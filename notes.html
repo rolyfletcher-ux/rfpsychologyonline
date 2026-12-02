@@ -9,6 +9,10 @@
   <meta name="description" content="Short, plain-English reflections on therapy, old patterns, and everyday life from Dr Roly Fletcher.">
 
   <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       font-family: Arial, sans-serif;
       margin: 0;
@@ -51,6 +55,49 @@
       height: auto;
     }
 
+    /* Compact collapsible index */
+    .notes-index {
+      max-width: 600px;
+      margin: 25px auto 10px auto;
+      text-align: left;
+      border: 1px solid #E5E5E5;
+      border-radius: 4px;
+      padding: 10px 14px;
+      background-color: #FAFAFA;
+    }
+
+    .notes-index summary {
+      cursor: pointer;
+      font-family: Georgia, serif;
+      font-size: 1rem;
+      font-weight: bold;
+      color: black;
+      list-style-position: inside;
+    }
+
+    .notes-index summary:hover {
+      opacity: 0.75;
+    }
+
+    .notes-index ul {
+      margin: 12px 0 4px 0;
+      padding-left: 18px;
+    }
+
+    .notes-index li {
+      margin-bottom: 6px;
+    }
+
+    .notes-index a {
+      font-weight: normal;
+      text-decoration: underline;
+      margin-right: 0;
+    }
+
+    .notes-index a:hover {
+      opacity: 0.7;
+    }
+
     .notes-list {
       max-width: 600px;
       margin: 30px auto;
@@ -78,6 +125,20 @@
       max-width: none;
     }
 
+    .back-to-top {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 0.85rem;
+      font-weight: normal;
+      color: #555555;
+      text-decoration: none;
+    }
+
+    .back-to-top:hover {
+      color: black;
+      text-decoration: underline;
+    }
+
     @media (min-width: 768px) {
       .container {
         padding: 40px;
@@ -100,7 +161,7 @@
   </style>
 </head>
 
-<body>
+<body id="top">
   <div class="container">
     <div class="left-links">
       <a href="index.html">Home</a>
@@ -124,47 +185,18 @@
       Occasional, un-hurried notes on everyday patterns, relationships, and what helps us feel grounded.
     </p>
 
+    <details class="notes-index">
+      <summary>Quick Jump: All Notes (4)</summary>
+      <ul>
+        <li><a href="#red-scarf">When a Red Scarf Means Death</a></li>
+        <li><a href="#boy-escape">The Boy Who Wished to Escape</a></li>
+        <li><a href="#coat-hooks">A Hallway Full of Coat Hooks</a></li>
+        <li><a href="#smells-of-smoke">When Love Smells of Smoke</a></li>
+      </ul>
+    </details>
+
     <div class="notes-list">
-      <article class="note-entry">
-        <h3>When Love Smells of Smoke</h3>
-        <p>
-          Imagine a small child being hugged tightly by a parent who smokes. Before the child has words for tobacco, comfort, or safety, their nervous system simply learns a quiet equation: love smells of smoke.
-        </p>
-        <p>
-          Years later, as an adult, that same person might walk past clear, fresh air and feel strangely unmoved, yet feel an immediate, familiar pull toward situations or relationships that carry that old, smoky tension. We rarely choose what is merely pleasant; we tend to reach for what feels like home.
-        </p>
-        <p>
-          Much of therapy is simply noticing the air we have been breathing all along. Once we can smell the smoke for what it is—an old association rather than a requirement for closeness—we become freer to step outside and take a breath of something clearer.
-        </p>
-      </article>
-
-      <article class="note-entry">
-        <h3>A Hallway Full of Coat Hooks</h3>
-        <p>
-          We often wonder why we keep ending up in the same kind of relationship or having the same exhausting argument with different people. It can feel as though we are cursed to repeat old family dynamics no matter how hard we try to choose differently.
-        </p>
-        <p>
-          Part of the reason is that the wider world is like a long hallway lined with familiar coat hooks. Wherever you go, there is never any shortage of people happy to wear the exact same hats your family wore—the strict judge, the anxious rescuer, or the person looking for someone to carry their blame. When an old expectation meets a matching hook, it hangs there effortlessly.
-        </p>
-        <p>
-          Therapy does not clear the hooks out of the hallway, because we cannot redesign other people. What it does is help you notice the shape of your own coat—so you can walk past the hooks that no longer fit, without taking them personally, and keep walking until you find where you actually belong.
-        </p>
-      </article>
-
-      <article class="note-entry">
-        <h3>The Boy Who Wished to Escape</h3>
-        <p>
-          Imagine a small boy slipping quietly out of the back door into the garden to play. Inside the house, the atmosphere is heavy with unspoken rules, sudden anger, and the constant tension of trying not to put a foot wrong. Out among the bushes at the bottom of the garden, out of view from the kitchen window, he can finally exhale, invent his own world, and move without feeling watched.
-        </p>
-        <p>
-          When we grow up in homes where the air feels unsafe, we rarely sit down and plan a grand rebellion. Instead, we find small, quiet exits—a corner of the garden, a long walk, a book, a space where nobody is keeping score. Those early retreats are not weakness; they are a child's first, instinctive way of protecting a self that needs room to breathe.
-        </p>
-        <p>
-          Years later, long after we have grown up and built a home of our own, it is easy to catch ourselves still tiptoeing across the landing as if someone might suddenly shout from downstairs. Part of therapy is recognising how well that small boy did his job—and slowly letting the body realise we no longer have to hide behind the bushes just to feel free.
-        </p>
-      </article>
-
-      <article class="note-entry">
+      <article class="note-entry" id="red-scarf">
         <h3>When a Red Scarf Means Death</h3>
         <p>
           Imagine a man walking down a quiet street on an ordinary afternoon when, out of nowhere, he is hit by a full-blown panic attack. His heart pounds, his chest tightens, and his body reacts as though his life were in immediate danger—yet nothing around him makes any sense of the terror.
@@ -175,6 +207,49 @@
         <p>
           Much of what feels like an "irrational" reaction in adult life works the exact same way. A sharp tone in a text message, a door closing too loudly, or a coat left hanging in the hall can act just like that red scarf—triggering an old chemical storm that belongs to another time and place. Therapy is not about scolding ourselves for panicking; it is about patiently tracing the scarf back to the car, until the body learns that today is safe.
         </p>
+        <a href="#top" class="back-to-top">↑ Back to top</a>
+      </article>
+
+      <article class="note-entry" id="boy-escape">
+        <h3>The Boy Who Wished to Escape</h3>
+        <p>
+          Imagine a small boy slipping quietly out of the back door into the garden to play. Inside the house, the atmosphere is heavy with unspoken rules, sudden anger, and the constant tension of trying not to put a foot wrong. Out among the bushes at the bottom of the garden, out of view from the kitchen window, he can finally exhale, invent his own world, and move without feeling watched.
+        </p>
+        <p>
+          When we grow up in homes where the air feels unsafe, we rarely sit down and plan a grand rebellion. Instead, we find small, quiet exits—a corner of the garden, a long walk, a book, a space where nobody is keeping score. Those early retreats are not weakness; they are a child's first, instinctive way of protecting a self that needs room to breathe.
+        </p>
+        <p>
+          Years later, long after we have grown up and built a home of our own, it is easy to catch ourselves still tiptoeing across the landing as if someone might suddenly shout from downstairs. Part of therapy is recognising how well that small boy did his job—and slowly letting the body realise we no longer have to hide behind the bushes just to feel free.
+        </p>
+        <a href="#top" class="back-to-top">↑ Back to top</a>
+      </article>
+
+      <article class="note-entry" id="coat-hooks">
+        <h3>A Hallway Full of Coat Hooks</h3>
+        <p>
+          We often wonder why we keep ending up in the same kind of relationship or having the same exhausting argument with different people. It can feel as though we are cursed to repeat old family dynamics no matter how hard we try to choose differently.
+        </p>
+        <p>
+          Part of the reason is that the wider world is like a long hallway lined with familiar coat hooks. Wherever you go, there is never any shortage of people happy to wear the exact same hats your family wore—the strict judge, the anxious rescuer, or the person looking for someone to carry their blame. When an old expectation meets a matching hook, it hangs there effortlessly.
+        </p>
+        <p>
+          Therapy does not clear the hooks out of the hallway, because we cannot redesign other people. What it does is help you notice the shape of your own coat—so you can walk past the hooks that no longer fit, without taking them personally, and keep walking until you find where you actually belong.
+        </p>
+        <a href="#top" class="back-to-top">↑ Back to top</a>
+      </article>
+
+      <article class="note-entry" id="smells-of-smoke">
+        <h3>When Love Smells of Smoke</h3>
+        <p>
+          Imagine a small child being hugged tightly by a parent who smokes. Before the child has words for tobacco, comfort, or safety, their nervous system simply learns a quiet equation: love smells of smoke.
+        </p>
+        <p>
+          Years later, as an adult, that same person might walk past clear, fresh air and feel strangely unmoved, yet feel an immediate, familiar pull toward situations or relationships that carry that old, smoky tension. We rarely choose what is merely pleasant; we tend to reach for what feels like home.
+        </p>
+        <p>
+          Much of therapy is simply noticing the air we have been breathing all along. Once we can smell the smoke for what it is—an old association rather than a requirement for closeness—we become freer to step outside and take a breath of something clearer.
+        </p>
+        <a href="#top" class="back-to-top">↑ Back to top</a>
       </article>
     </div>
   </div>
